@@ -1,8 +1,15 @@
-Sales & Customer Performance Dashboard
+# **Sales & Customer Performance Dashboard**
 
-This showcased expertise in MySQL (Advanced), SQL (Window Functions, CTEs), and Tableau Dashboards to deliver actionable business insights and data-driven decisions.
+## **Overview**
 
-This project features two interactive **Tableau dashboards** and a companion set of advanced **SQL queries** designed to provide key stakeholders, including sales managers and executives, with comprehensive insights into **sales performance** and **customer behavior**. The dashboards enable **year-over-year analysis**, trend identification, and customer segmentation, while the SQL layer powers **deep-dive analytics** through techniques like **window functions**, **CTEs**, and **rolling aggregates** — uncovering actionable business insights and supporting strategic decision-making.
+Showcased expertise in **MySQL (Advanced)**, **SQL (Window Functions, CTEs)**, and **Tableau Dashboards** to deliver **actionable business insights** and **data-driven decisions**.
+
+## **Project Details**
+
+This project features two interactive **Tableau dashboards** and a companion set of advanced **SQL queries** designed to provide key stakeholders, including sales managers and executives, with comprehensive insights into **sales performance** and **customer behavior**.  
+
+The dashboards enable **year-over-year analysis**, **trend identification**, and **customer segmentation**, while the SQL layer powers **deep-dive analytics** through techniques like **window functions**, **CTEs**, and **rolling aggregates** — uncovering **actionable business insights** and supporting **strategic decision-making**.
+
 
 ---
 # **Sales & Customer Analytics Dashboard**
