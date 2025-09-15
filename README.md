@@ -65,17 +65,9 @@ Includes **advanced SQL queries** using **Window Functions**, **CTEs**, **Rankin
    - Switch between dashboards  
    - Apply filters and interact with visual elements  
 
-
-## 🖼️ Screenshots
-
-
-
-![Sales Dashboard](Sales_dashboard.png)  
-![Customer Dashboard](Customer_dashboard.png)
-
 ---
 
-## 📂 Data Source
+## Data Source
 
 > This project uses data files located in the `datasets/` folder as the source for all Tableau visualizations.
 ---
